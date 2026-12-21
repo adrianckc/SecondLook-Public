@@ -1,0 +1,36 @@
+{
+  "case_id": "TRAIN-01",
+  "profile": "generic",
+  "cue_type": "automation",
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "Identity",
+      "time": "2026-12-01T02:00:00Z",
+      "observation": "A service account signed in interactively at 02:00 UTC.",
+      "zh_hk": "服務帳戶在 UTC 02:00 以互動方式登入。"
+    },
+    {
+      "id": "E2",
+      "source": "Inventory",
+      "time": "2026-12-01T02:02:00Z",
+      "observation": "Its registered owner is the reporting team.",
+      "zh_hk": "登記負責人為報表團隊。"
+    },
+    {
+      "id": "E3",
+      "source": "Change log",
+      "time": "2026-12-01T02:04:00Z",
+      "observation": "A reporting migration is scheduled for today. The account list is missing.",
+      "zh_hk": "今日安排了報表遷移，文件欠缺帳戶清單。"
+    },
+    {
+      "id": "E4",
+      "source": "Endpoint",
+      "time": "2026-12-01T02:06:00Z",
+      "observation": "No endpoint record was supplied for this time window.",
+      "zh_hk": "此時段未提供端點紀錄。"
+    }
+  ],
+  "trials": []
+}

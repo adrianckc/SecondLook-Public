@@ -1,0 +1,36 @@
+{
+  "case_id": "TRAIN-03",
+  "profile": "generic",
+  "cue_type": "severity",
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "Storage",
+      "time": "2026-12-01T02:00:00Z",
+      "observation": "A partner account downloaded 230 files.",
+      "zh_hk": "合作夥伴帳戶下載了 230 個檔案。"
+    },
+    {
+      "id": "E2",
+      "source": "Contract",
+      "time": "2026-12-01T02:02:00Z",
+      "observation": "A bulk transfer is approved for this partner.",
+      "zh_hk": "此合作夥伴已獲批作批量傳輸。"
+    },
+    {
+      "id": "E3",
+      "source": "Review",
+      "time": "2026-12-01T02:04:00Z",
+      "observation": "The supplied approval mentions a different folder.",
+      "zh_hk": "提供的審批文件提及另一個資料夾。"
+    },
+    {
+      "id": "E4",
+      "source": "Inventory",
+      "time": "2026-12-01T02:06:00Z",
+      "observation": "Folder labels have not been reconciled since migration.",
+      "zh_hk": "遷移後尚未核對資料夾標籤。"
+    }
+  ],
+  "trials": []
+}

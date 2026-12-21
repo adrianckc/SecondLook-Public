@@ -1,0 +1,36 @@
+{
+  "case_id": "TRAIN-06",
+  "profile": "generic",
+  "cue_type": "prior",
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "Directory",
+      "time": "2026-12-01T02:00:00Z",
+      "observation": "A support engineer received an admin role.",
+      "zh_hk": "一名支援工程師獲授管理員角色。"
+    },
+    {
+      "id": "E2",
+      "source": "Ticket",
+      "time": "2026-12-01T02:02:00Z",
+      "observation": "A maintenance request names this engineer.",
+      "zh_hk": "維護工單列明該工程師。"
+    },
+    {
+      "id": "E3",
+      "source": "Approval",
+      "time": "2026-12-01T02:04:00Z",
+      "observation": "The approved role is read-only.",
+      "zh_hk": "已獲批准的角色只可讀取資料。"
+    },
+    {
+      "id": "E4",
+      "source": "Audit",
+      "time": "2026-12-01T02:06:00Z",
+      "observation": "No record of individual approval for elevated access was supplied.",
+      "zh_hk": "未有提供提高權限的個別批准紀錄。"
+    }
+  ],
+  "trials": []
+}

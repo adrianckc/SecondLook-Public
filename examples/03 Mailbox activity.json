@@ -1,0 +1,36 @@
+{
+  "case_id": "TRAIN-02",
+  "profile": "generic",
+  "cue_type": "authority",
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "Mail audit",
+      "time": "2026-12-01T02:00:00Z",
+      "observation": "A mailbox rule moved supplier replies to an archive.",
+      "zh_hk": "郵箱規則將供應商回覆移到封存資料夾。"
+    },
+    {
+      "id": "E2",
+      "source": "Identity",
+      "time": "2026-12-01T02:02:00Z",
+      "observation": "The session originated from a familiar network.",
+      "zh_hk": "連線來自常用網絡。"
+    },
+    {
+      "id": "E3",
+      "source": "Support",
+      "time": "2026-12-01T02:04:00Z",
+      "observation": "A user asked for help with missing invoices.",
+      "zh_hk": "用戶要求協助尋找遺失的發票。"
+    },
+    {
+      "id": "E4",
+      "source": "Trace",
+      "time": "2026-12-01T02:06:00Z",
+      "observation": "Trace coverage ends before the new rule appeared.",
+      "zh_hk": "郵件追蹤覆蓋在新規則出現前已結束。"
+    }
+  ],
+  "trials": []
+}

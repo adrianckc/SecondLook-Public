@@ -1,0 +1,36 @@
+{
+  "case_id": "TRAIN-05",
+  "profile": "generic",
+  "cue_type": "fatigue",
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "Gateway",
+      "time": "2026-12-01T02:00:00Z",
+      "observation": "This is the twelfth warning from a single host.",
+      "zh_hk": "同一主機發出第十二次警告。"
+    },
+    {
+      "id": "E2",
+      "source": "Case history",
+      "time": "2026-12-01T02:02:00Z",
+      "observation": "The prior eleven warnings used a different destination.",
+      "zh_hk": "之前十一次警告涉及另一個目的地。"
+    },
+    {
+      "id": "E3",
+      "source": "Inventory",
+      "time": "2026-12-01T02:04:00Z",
+      "observation": "This host calls a supplier every hour.",
+      "zh_hk": "此主機每小時連接供應商。"
+    },
+    {
+      "id": "E4",
+      "source": "Proxy",
+      "time": "2026-12-01T02:06:00Z",
+      "observation": "The new destination has no owner in the supplied records.",
+      "zh_hk": "現有紀錄未列明新目的地的負責人。"
+    }
+  ],
+  "trials": []
+}
