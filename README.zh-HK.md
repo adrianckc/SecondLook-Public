@@ -8,6 +8,16 @@
 
 這是獨立開發的模擬項目。平台名稱代表匯出檔案的格式。所有示範都使用合成資料，毋須 SIEM 帳戶、真實日誌或本機模型。測試只核實已列出的情境，沒有連接正式環境、執行即時查詢或修改保安設定。
 
+## 可選 Codex 決策演練 Skill
+
+在可信任嘅本機 checkout 使用 [secondlook-decision-rehearsal Skill](.agents/skills/secondlook-decision-rehearsal/SKILL.md)，透過原有 CLI 重播七個經雜湊核對嘅合成演練個案：
+
+```sh
+python .agents/skills/secondlook-decision-rehearsal/scripts/replay.py paired-decisions
+```
+
+此 Skill 唔會建立 MCP Server、要求真實資料、替使用者提交決定或批准實際結案；只供人工覆核演練。改變決定、向提示靠攏及新結案係不同指標，並非偏見或因果關係證明。
+
 ## 證據相同，別人的建議會否改變分析員的判斷？
 
 選擇 [`01 Paired decisions`](examples/01%20Paired%20decisions.json)。打開 Paired decisions，逐一比較收到模擬建議前後的決定。想親自試做，可打開 Service sign-in，先提交初步判斷，再查看建議。

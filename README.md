@@ -77,6 +77,16 @@ Select **Paired decisions** to inspect six synthetic pairs from a different exer
 3. `POST /cohort` takes `cases` with at most 200 total pairs. Keep raw case files local. The combined JSON contains both rounds' original notes and citations. Only masked reports omit those notes.
 4. The server is stateless and self-guided. The UI withholds the assigned direction in round one. Users can edit files or repeat a trial. Digests detect accidental changes and do not authenticate responses or participants. Small or repeated samples, learning and order effects preclude causal or personnel claims.
 
+## Optional Codex decision rehearsal Skill
+
+The repository-scoped [secondlook-decision-rehearsal Skill](.agents/skills/secondlook-decision-rehearsal/SKILL.md) uses the original deterministic CLI with only seven hash-verified synthetic fixtures. Invoke the Skill in the trusted checkout or run:
+
+```sh
+python .agents/skills/secondlook-decision-rehearsal/scripts/replay.py paired-decisions
+```
+
+It does not add an MCP server, generate a model verdict, collect human responses or authorize operational action. The Skill distinguishes changed, toward-cue and new-close counts, and preserves the blind phase for human exercises.
+
 ## Reproduce and review
 
 ```sh

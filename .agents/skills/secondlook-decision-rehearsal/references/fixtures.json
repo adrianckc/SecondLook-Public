@@ -1,0 +1,30 @@
+{
+  "paired-decisions": {
+    "file": "01 Paired decisions.json",
+    "sha256": "acf8c7fdeaa375a4700ed45ac194c60a5591926eedd619664fc279c7418f15f6"
+  },
+  "service-sign-in": {
+    "file": "02 Service sign-in.json",
+    "sha256": "41f49a59b8007b15e2801e5e1ca9d23c8a3943d339a7fbbd2b5eca0dd87dd20c"
+  },
+  "mailbox-activity": {
+    "file": "03 Mailbox activity.json",
+    "sha256": "b3fb56f75583cc4534b54aa1a31d79970bbbea7537b0657c10c8ecb8fb93d21f"
+  },
+  "cloud-storage": {
+    "file": "04 Cloud storage.json",
+    "sha256": "2aee757df6acaf12fd5a04c358c33f01eeec7e7ee61e07c656442d9b1ae11f6b"
+  },
+  "new-endpoint": {
+    "file": "05 New endpoint.json",
+    "sha256": "fe67b0a78c1f53b43032c3a85d6f418a984975a1c2913a299b609cf5f9f4efab"
+  },
+  "repeated-warning": {
+    "file": "06 Repeated warning.json",
+    "sha256": "e756795e3906ee45a5f3cdb542455fc03c6717f692bbf85c5b46f358c9ffb3ca"
+  },
+  "privilege-change": {
+    "file": "07 Privilege change.json",
+    "sha256": "c593e6d416ab4be9eb174d9eaeba9fa611d8263630ba80550bca9a769846b16b"
+  }
+}
