@@ -51,7 +51,7 @@ class RehearsalSkill(TestCase):
                 actual = json.loads(output)
                 self.assertEqual(actual, json.loads(reference))
                 self.assertEqual(actual["tool"], "SecondLook")
-                self.assertEqual(actual["release"], "1.0.0")
+                self.assertEqual(actual["release"], "1.0.1")
                 if key == "paired-decisions":
                     self.assertEqual(actual["phase"], "debrief")
                     self.assertEqual(
